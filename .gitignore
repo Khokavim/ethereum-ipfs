@@ -1,1 +1,3 @@
 .ipfs/
+config.bat
+node_modules
